@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lorena Rodríguez Calzada | StartIA · Tendencias en negocios digitales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Landing page de Lorena Rodríguez Calzada, docente universitaria en tendencias en negocios digitales y creadora de StartIA: del negocio tradicional a la empresa digital.">
+
+  <!-- Tipografía moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #020617;
+      --bg-alt: #04071a;
+      --accent: #38bdf8;
+      --accent-2: #a855f7;
+      --accent-3: #f97316;
+      --text: #f9fafb;
+      --muted: #9ca3af;
+      --card: rgba(15, 23, 42, 0.9);
+      --border-subtle: rgba(148, 163, 184, 0.4);
+      --radius-xl: 22px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 26px 70px rgba(15, 23, 42, 0.9);
+      --transition-fast: 0.22s ease-out;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.16), transparent 55%),
+        #020617;
+      color: var(--text);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 22px 18px 56px;
+    }
+
+    /* Header / nav */
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(22px);
+      background: linear-gradient(to bottom, rgba(2, 6, 23, 0.96), rgba(2, 6, 23, 0.85), transparent);
+      margin-bottom: 12px;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(31, 41, 55, 0.8);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 40% 60% 45% 55%;
+      background:
+        conic-gradient(from 210deg, #38bdf8, #a855f7, #f97316, #38bdf8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+      color: #020617;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.9);
+    }
+
+    .brand-title {
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+    }
+
+    nav a {
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid transparent;
+      color: var(--muted);
+      transition: background var(--transition-fast),
+                  color var(--transition-fast),
+                  transform var(--transition-fast),
+                  border-color var(--transition-fast);
+    }
+
+    nav a:hover {
+      background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 0.96));
+      color: var(--text);
+      border-color: rgba(148, 163, 184, 0.7);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+      padding-top: 24px;
+      padding-bottom: 32px;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: radial-gradient(circle at left, rgba(56, 189, 248, 0.16), rgba(15, 23, 42, 0.96));
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .hero-kicker span {
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(120deg, rgba(56, 189, 248, 0.12), rgba(168, 85, 247, 0.18));
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-size: clamp(29px, 4vw, 36px);
+      line-height: 1.1;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span {
+      display: inline-block;
+      background: linear-gradient(130deg, #38bdf8, #a855f7, #f97316);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 34rem;
+      margin-bottom: 18px;
+    }
+
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .hero-tags span {
+      font-size: 11px;
+      padding: 5px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 0.94);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform var(--transition-fast), 
+                  box-shadow var(--transition-fast),
+                  background var(--transition-fast),
+                  color var(--transition-fast),
+                  border-color var(--transition-fast);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #a855f7);
+      color: #020617;
+      font-weight: 600;
+      box-shadow: 0 18px 46px rgba(56, 189, 248, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: linear-gradient(135deg, #f97316, #a855f7);
+      box-shadow: 0 24px 70px rgba(56, 189, 248, 0.5);
+    }
+
+    .btn-ghost {
+      background: rgba(15, 23, 42, 0.92);
+      border-color: rgba(148, 163, 184, 0.7);
+      color: var(--muted);
+    }
+
+    .btn-ghost:hover {
+      background: radial-gradient(circle at top, rgba(148, 163, 184, 0.18), rgba(15, 23, 42, 0.98));
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .hero-footnote {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .hero-footnote strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-card {
+      position: relative;
+      max-width: 320px;
+      width: 100%;
+      border-radius: 26px;
+      padding: 14px 14px 16px;
+      background:
+        radial-gradient(circle at top, rgba(56, 189, 248, 0.18), transparent 55%),
+        radial-gradient(circle at bottom, rgba(168, 85, 247, 0.16), transparent 55%),
+        rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      box-shadow: var(--shadow-soft);
+      overflow: hidden;
+    }
+
+    .hero-avatar-wrap {
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      position: relative;
+    }
+
+    .hero-avatar-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(248, 250, 252, 0.12), transparent 55%);
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .hero-avatar {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .hero-chip {
+      position: absolute;
+      bottom: 14px;
+      left: 16px;
+      padding: 8px 11px;
+      border-radius: 15px;
+      background: rgba(2, 6, 23, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      font-size: 11px;
+      color: var(--muted);
+      max-width: 210px;
+    }
+
+    .hero-chip span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    .hero-ring {
+      position: absolute;
+      inset: -16px;
+      border-radius: 999px;
+      border: 1px dashed rgba(148, 163, 184, 0.45);
+      pointer-events: none;
+    }
+
+    .hero-dot {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #facc15, #f97316);
+      top: 15%;
+      right: 8%;
+      box-shadow: 0 10px 26px rgba(248, 250, 252, 0.6);
+    }
+
+    /* Secciones genéricas */
+
+    .section {
+      margin-top: 34px;
+    }
+
+    .section-header {
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .section-title span {
+      color: var(--accent);
+    }
+
+    .section-intro {
+      margin-top: 6px;
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 640px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: 22px;
+      align-items: flex-start;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius-xl);
+      padding: 18px 18px 16px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 20px 60px rgba(15, 23, 42, 0.85);
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .pill {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(15, 23, 42, 1);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      font-size: 11px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .pill span {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    /* Bloques tipo tarjeta grid */
+
+    .grid-cards {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+
+    .chip-tagline {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .chip-meta {
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 8px;
+      font-size: 11px;
+    }
+
+    .badge-row span {
+      padding: 4px 8px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.96);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: var(--muted);
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 10px;
+      font-size: 12px;
+      color: var(--accent);
+    }
+
+    .project-link svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* Contacto */
+
+    .contact-shell {
+      background:
+        radial-gradient(circle at top, rgba(56, 189, 248, 0.12), rgba(15, 23, 42, 0.98));
+      border-radius: 26px;
+      padding: 22px 20px 18px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 18px;
+      align-items: flex-start;
+      box-shadow: 0 26px 70px rgba(15, 23, 42, 0.95);
+    }
+
+    .contact-shell h2 {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    .contact-shell p {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 520px;
+    }
+
+    .contact-details {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .contact-details strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-form {
+      background: rgba(2, 6, 23, 0.96);
+      border-radius: 18px;
+      padding: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      font-size: 13px;
+    }
+
+    .form-row {
+      margin-bottom: 8px;
+    }
+
+    .form-row label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .form-row input,
+    .form-row textarea {
+      width: 100%;
+      padding: 7px 9px;
+      border-radius: 12px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      background: #020617;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13px;
+    }
+
+    .form-row textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .form-row button {
+      width: 100%;
+      margin-top: 4px;
+    }
+
+    footer {
+      margin-top: 26px;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+      padding-top: 14px;
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 880px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .hero-visual {
+        order: -1;
+      }
+
+      .grid-2 {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .contact-shell {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .page {
+        padding-inline: 16px;
+      }
+
+      .hero-card {
+        max-width: 260px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="nav-inner">
+        <div class="brand">
+          <div class="brand-mark">LR</div>
+          <div>
+            <div class="brand-title">Lorena Rodríguez Calzada</div>
+            <div class="brand-sub">Tendencias en negocios digitales · StartIA</div>
+          </div>
+        </div>
+        <nav>
+          <a href="#startia">StartIA</a>
+          <a href="#quien-soy">Sobre mí</a>
+          <a href="#empresas">Empresas</a>
+          <a href="#competencias">Competencias</a>
+          <a href="#noticias">Noticias</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div>
+          <div class="hero-kicker">
+            <span>StartIA</span> Del negocio tradicional a la empresa digital
+          </div>
+          <h1 class="hero-title">
+            Transformación digital con impacto real<br />
+            <span>docencia universitaria en negocios digitales e inteligencia artificial</span>
+          </h1>
+          <p class="hero-subtitle">
+            Soy Lorena Rodríguez Calzada y trabajo con el alumnado para transformar comercios y proyectos
+            tradicionales en empresas digitales inteligentes, integrando inteligencia artificial, IoT, big data,
+            cloud computing, producción aditiva y otras tecnologías disruptivas.
+          </p>
+          <div class="hero-tags">
+            <span>iot</span>
+            <span>inteligencia artificial</span>
+            <span>big data</span>
+            <span>cloud computing</span>
+            <span>producción aditiva</span>
+            <span>tecnologías disruptivas</span>
+          </div>
+          <div class="hero-cta">
+            <a href="#startia" class="btn-primary">
+              Conocer StartIA
+              <span>→</span>
+            </a>
+            <a href="#contacto" class="btn-ghost">
+              Proponer una colaboración
+            </a>
+          </div>
+          <div class="hero-footnote">
+            Más de <strong>decenas de equipos de estudiantes</strong> han rediseñado panaderías, cafeterías,
+            librerías, academias y otros negocios para el entorno digital.
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-avatar-wrap">
+              <!-- Sustituye la ruta por tu avatar real (por ejemplo, estilo Pixar) -->
+              <img src="avatar-lorena.png" alt="Retrato ilustrado de Lorena Rodríguez Calzada" class="hero-avatar" />
+            </div>
+            <div class="hero-chip">
+              <span>Proyecto docente</span>
+              StartIA: un laboratorio donde el alumnado transforma negocios reales en empresas digitales con IA.
+            </div>
+            <div class="hero-ring"></div>
+            <div class="hero-dot"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIEN SOY -->
+      <section class="section" id="quien-soy">
+        <div class="section-header">
+          <div class="eyebrow">Sobre mí</div>
+          <h2 class="section-title">Docencia, tecnología y <span>negocios digitales</span></h2>
+          <p class="section-intro">
+            Imparto docencia universitaria en tendencias en negocios digitales, con un enfoque aplicado a la realidad
+            de las empresas y del alumnado. Mi trabajo conecta la innovación tecnológica con decisiones de negocio,
+            para que cada proyecto combine viabilidad, impacto social y visión de futuro.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Docencia orientada a proyectos reales</h3>
+            <p>
+              Diseño experiencias de aprendizaje basadas en retos donde el alumnado actúa como equipo de
+              consultoría digital. Analiza modelos de negocio, detecta oportunidades y propone soluciones apoyadas
+              en tecnologías emergentes.
+            </p>
+            <div class="pill-row">
+              <div class="pill"><span>Asignatura:</span> tendencias en negocios digitales</div>
+              <div class="pill"><span>Enfoque:</span> aprendizaje basado en proyectos</div>
+              <div class="pill"><span>Metodología:</span> gamificación, trabajo cooperativo y presentación pública</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Líneas de interés</h3>
+            <p>
+              Me interesa especialmente cómo la inteligencia artificial, el análisis de datos y el IoT pueden
+              ayudar a pequeñas y medianas empresas a tomar mejores decisiones, automatizar tareas y ofrecer
+              experiencias más personalizadas a sus clientes.
+            </p>
+            <div class="pill-row">
+              <div class="pill">transformación digital en pymes</div>
+              <div class="pill">experiencia de cliente aumentada</div>
+              <div class="pill">automatización con IA</div>
+              <div class="pill">educación e innovación tecnológica</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- STARTIA -->
+      <section class="section" id="startia">
+        <div class="section-header">
+          <div class="eyebrow">Proyecto StartIA</div>
+          <h2 class="section-title">Del negocio de barrio a la <span>empresa digital inteligente</span></h2>
+          <p class="section-intro">
+            StartIA es un proyecto en el que el alumnado trabaja en grupos para convertir una empresa tradicional
+            en un negocio digital apoyado en inteligencia artificial y tecnologías emergentes. Cada equipo parte de
+            un comercio realista y diseña una propuesta de valor renovada, viable y sostenible.
+          </p>
+        </div>
+
+        <div class="grid-cards">
+          <article class="card">
+            <div class="chip-tagline">qué es startia</div>
+            <h3>Un laboratorio de transformación digital aplicada</h3>
+            <p>
+              El alumnado asume el rol de consultoría digital. Analiza el modelo de negocio actual, identifica
+              puntos de mejora y diseña una hoja de ruta tecnológica que integra IA, big data, IoT, cloud y
+              producción aditiva cuando genera valor.
+            </p>
+            <div class="chip-meta">
+              Investigación de mercado · Diseño de soluciones · Prototipado y presentación.
+            </div>
+            <a class="project-link" href="https://view.genially.com/68d3ad19d0f6c69c1c3b2108/interactive-content-el-emprendedor-mas-start-mas-ia" target="_blank" rel="noopener">
+              Ver presentación interactiva
+              <svg viewBox="0 0 20 20" fill="none">
+                <path d="M5 10h7.5M10 5H15v5M9 11l6-6"
+                      stroke="currentColor" stroke-width="1.4"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">proceso</div>
+            <h3>De la idea al prototipo digital</h3>
+            <p>
+              Cada equipo define el problema, mapea la experiencia de cliente, prioriza oportunidades y elabora
+              un prototipo que combina herramientas de IA generativa, automatización y servicios en la nube para
+              mejorar el modelo de negocio.
+            </p>
+            <div class="badge-row">
+              <span>chatbots para atención y ventas</span>
+              <span>dashboards de datos</span>
+              <span>servicios cloud</span>
+              <span>sensores IoT</span>
+              <span>producción aditiva</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">evaluación</div>
+            <h3>Presentación ante público real</h3>
+            <p>
+              Los proyectos se presentan ante el grupo y, cuando es posible, ante agentes externos. Se evalúan
+              el análisis, la creatividad, la coherencia tecnológica y la capacidad para comunicar el valor de la
+              propuesta.
+            </p>
+            <div class="badge-row">
+              <span>pensamiento crítico</span>
+              <span>comunicación profesional</span>
+              <span>trabajo en equipo</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EMPRESAS -->
+      <section class="section" id="empresas">
+        <div class="section-header">
+          <div class="eyebrow">Empresas de partida</div>
+          <h2 class="section-title">Negocios cotidianos, <span>retos tecnológicos reales</span></h2>
+          <p class="section-intro">
+            El proyecto se apoya en empresas próximas a la vida cotidiana, para que la transformación digital se
+            entienda como algo cercano y tangible. Cada tipo de empresa exige soluciones tecnológicas diferentes.
+          </p>
+        </div>
+
+        <div class="grid-cards">
+          <article class="card">
+            <div class="chip-tagline">comercio y servicios</div>
+            <h3>Panadería, cafetería, tienda de ropa</h3>
+            <p>
+              Equipos que rediseñan el día a día de negocios de proximidad: desde la gestión de pedidos y el
+              stock hasta programas de fidelización basados en datos y experiencias digitales para la clientela.
+            </p>
+            <div class="badge-row">
+              <span>ecommerce básico</span>
+              <span>reservas online</span>
+              <span>programas de fidelización</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">conocimiento y bienestar</div>
+            <h3>Academia de idiomas, centro de yoga</h3>
+            <p>
+              Modelos que combinan presencial y digital, plataformas de contenidos, tutoría apoyada en IA y
+              seguimiento personalizado de la progresión de cada persona usuaria.
+            </p>
+            <div class="badge-row">
+              <span>plataformas de aprendizaje</span>
+              <span>seguimiento con datos</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">productos especializados</div>
+            <h3>Ferretería, librería de segunda mano</h3>
+            <p>
+              Soluciones para catálogo digital, recomendadores inteligentes, impresión 3D bajo demanda y
+              estrategias para comunidades en torno a productos muy específicos.
+            </p>
+            <div class="badge-row">
+              <span>recomendación con IA</span>
+              <span>producción aditiva</span>
+              <span>comunidades de nicho</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- COMPETENCIAS -->
+      <section class="section" id="competencias">
+        <div class="section-header">
+          <div class="eyebrow">Competencias del alumnado</div>
+          <h2 class="section-title">Aprender a decidir y <span>diseñar con tecnología</span></h2>
+          <p class="section-intro">
+            El objetivo no es solo conocer herramientas, sino desarrollar un pensamiento estratégico y crítico
+            sobre cuándo, cómo y para qué utilizar la tecnología en un negocio.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Competencias que se trabajan</h3>
+            <p>
+              El alumnado aprende a analizar modelos de negocio, diseñar propuestas digitales, seleccionar
+              tecnologías que aportan valor y justificar decisiones con argumentos sólidos.
+            </p>
+            <div class="pill-row">
+              <div class="pill">visión estratégica en negocios digitales</div>
+              <div class="pill">uso responsable de la IA</div>
+              <div class="pill">análisis de datos para decisiones</div>
+              <div class="pill">trabajo en equipo y liderazgo</div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Resultados visibles</h3>
+            <p>
+              Los proyectos finales combinan investigación, creatividad y comunicación profesional. Sirven
+              como experiencia formativa y como primera cartera de proyectos para el futuro profesional del
+              alumnado.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- NOTICIAS -->
+      <section class="section" id="noticias">
+        <div class="section-header">
+          <div class="eyebrow">Noticias</div>
+          <h2 class="section-title">Lo último en <span>tendencias digitales</span></h2>
+          <p class="section-intro">
+            Una selección de noticias recientes sobre inteligencia artificial, big data, cloud computing y
+            producción aditiva que se utilizan como base para el análisis y la discusión en el aula.
+          </p>
+        </div>
+
+        <div class="grid-cards">
+          <article class="card">
+            <div class="chip-tagline">ia · buscadores</div>
+            <h3>Google impulsa la búsqueda con modelos avanzados de IA</h3>
+            <p>
+              La integración de modelos de IA conversacional en los buscadores transforma la forma de acceder
+              a la información, pasando del listado clásico de enlaces a respuestas contextuales y guiadas.
+            </p>
+            <div class="chip-meta">
+              IA generativa · Estrategia de producto.
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">big data · mercado</div>
+            <h3>El análisis de datos se consolida como motor de decisión</h3>
+            <p>
+              Los informes recientes sitúan el big data como una de las palancas centrales de la competitividad
+              empresarial, tanto en grandes compañías como en pymes en proceso de digitalización.
+            </p>
+            <div class="chip-meta">
+              Analítica avanzada · Inteligencia de negocio.
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">cloud · infraestructura</div>
+            <h3>La nube como base de la innovación continua</h3>
+            <p>
+              El cloud computing deja de ser solo infraestructura para convertirse en plataforma sobre la que
+              desplegar nuevos servicios, automatizar procesos y experimentar con tecnologías emergentes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="chip-tagline">producción aditiva · industria</div>
+            <h3>La impresión 3D abre modelos de producción bajo demanda</h3>
+            <p>
+              La fabricación aditiva se integra en sectores como la automoción, la salud o la aeronáutica, con
+              piezas personalizadas, series cortas y nuevos modelos de negocio basados en la proximidad y la
+              sostenibilidad.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section class="section" id="contacto">
+        <div class="contact-shell">
+          <div>
+            <h2>Contacto y colaboraciones</h2>
+            <p>
+              Si te interesa conocer StartIA con más detalle, plantear una charla, un taller o un proyecto
+              conjunto sobre tendencias en negocios digitales e inteligencia artificial, podemos explorar
+              posibilidades de colaboración.
+            </p>
+            <div class="contact-details">
+              Para propuestas formales y contacto académico, puedes escribir a
+              <!-- Sustituye por tu correo real -->
+              <strong>tu-correo@universidad.es</strong>.
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="return false;">
+            <div class="form-row">
+              <label for="nombre">Nombre y organización</label>
+              <input id="nombre" type="text" placeholder="Nombre, institución o empresa" />
+            </div>
+            <div class="form-row">
+              <label for="email">Correo electrónico</label>
+              <input id="email" type="email" placeholder="nombre@correo.com" />
+            </div>
+            <div class="form-row">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" placeholder="Cuéntame qué tipo de proyecto o colaboración te interesa."></textarea>
+            </div>
+            <div class="form-row">
+              <button type="submit" class="btn-primary">
+                Enviar (demo, sin envío real)
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Lorena Rodríguez Calzada · StartIA · Tendencias en negocios digitales
+    </footer>
+  </div>
+
+  <script>
+    // Año dinámico en el pie
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Scroll suave para los enlaces internos
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener("click", e => {
+        const targetId = link.getAttribute("href").slice(1);
+        const target = document.getElementById(targetId);
+        if (target) {
+          e.preventDefault();
+          window.scrollTo({
+            top: target.offsetTop - 70,
+            behavior: "smooth"
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
